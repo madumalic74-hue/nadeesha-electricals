@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NADEESHA ELECTRICALS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header id="home" class="navbar">
+        <div class="logo-container">
+            <img src="images/Nadeesha-Electricals-Logo.png" alt="Nadeesha Electricals Logo" class="site-logo">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-container">
+        <img src="images/nadeesha-electricals-hero.png" alt="Nadeesha Electrical Services Hero Banner" class="hero-img">
+    </section>
+
+    <h1>NADEESHA ELECTRICALS</h1>
+
+    <section class="hero-section">
+        <h2>EXPERT ELECTRICAL SERVICES IN YOUR AREA</h2>
+        <p>TOP-Rated Electrical Professionals</p>
+    </section>
+
+    <section class="services-fade-in-section" id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>House Wiring &amp; Electrical Installation</li>
+            <li>Industrial &amp; Commercial Wiring</li>
+            <li>Circuit Troubleshooting &amp; Safety Inspections</li>
+        </ul>
+    </section>
+
+    <!-- How We Work -->
+    <section class="fade-in-section" id="how-we-work">
+        <h3>How We Work</h3>
+        <ol>
+            <li>Initial Site Inspection &amp; Assessment</li>
+            <li>Cost Estimation &amp; Quotation Approval</li>
+            <li>Execution of Electrical Work</li>
+            <li>Final Safety Testing &amp; Handover</li>
+        </ol>
+    </section>
+
+    <!-- Price List -->
+    <section id="prices">
+        <h2>Service Price List</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Service Category</th>
+                    <th>Description</th>
+                    <th>Estimated Price (LKR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Single Phase Wiring</td>
+                    <td>Per point wiring</td>
+                    <td>Rs. 1,200 - 1,500</td>
+                </tr>
+                <tr>
+                    <td>Electrical Troubleshooting &amp; Repair</td>
+                    <td>Identifying &amp; fixing wiring faults or errors</td>
+                    <td>Rs. 5,000 - 10,000+</td>
+                </tr>
+                <tr>
+                    <td>DB Board Installation (1 Phase)</td>
+                    <td>Distribution Board Wiring &amp; Installation</td>
+                    <td>Rs. 6,500</td>
+                </tr>
+                <tr>
+                    <td>DB Board Installation (3 Phase)</td>
+                    <td>Distribution Board Wiring &amp; Installation</td>
+                    <td>Rs. 15,000+</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Recent Work Gallery -->
+    <section class="work-gallery">
+        <h2>Our Recent Work</h2>
+        <div class="gallery-container">
+            <img src="images/image-work1.jpg" alt="Electrical work 1">
+            <img src="images/image-work2.jpg" alt="Electrical work 2">
+            <img src="images/image-work3.jpg" alt="Electrical work 3">
+        </div>
+    </section>
+
+    <!-- About-Us Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Nadeesha Electricals provides reliable, safe, and practical electrical and security
+            solutions for residential, commercial, and industrial clients. Our services cover
+            house and industrial wiring, DB board installations, capacitor banks, Automatic
+            Transfer Switch (ATS) panels, CCTV systems, and electrical troubleshooting.
+        </p>
+    </section>
+
+    <div class="vm-container">
+        <!-- Our Vision Box -->
+        <div class="vm-card">
+            <div class="vm-icon">⚡</div>
+            <h3>Our Vision</h3>
+            <p>
+                To be the most trusted and leading electrical solutions provider, delivering safe, reliable, and innovative power systems for homes, businesses, and industries.
+            </p>
+        </div>
+
+        <!-- Our Mission Box -->
+        <div class="vm-card">
+            <div class="vm-icon">⚡</div>
+            <h3>Our Mission</h3>
+            <p>
+                To provide high-quality electrical wiring, maintenance, and power solutions with strict safety standards, skilled workmanship, and prompt customer service at fair pricing.
+            </p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <div class="contact-links">
+            <p><strong>Phone:</strong> <a href="tel:+94770345769">077 034 5769</a></p>
+            <p>
+                <a href="https://wa.me/94770345769" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                |
+                <a href="https://www.facebook.com/profile.php?id=100030783986728" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </p>
+            <p><strong>Email:</strong> <a href="mailto:nadeeshaprabath88@gmail.com">nadeeshaprabath88@gmail.com</a></p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Get a Free Quote via WhatsApp</h3>
+            <form id="whatsappForm" onsubmit="sendToWhatsApp(event)">
+                <input type="text" id="custName" placeholder="Your Name" required>
+                <input type="text" id="custPhone" placeholder="Phone Number" required>
+                <input type="text" id="custLocation" placeholder="Location / Area" required>
+                <textarea id="custMsg" placeholder="Required Electrical Service" rows="3" required></textarea>
+                <button type="submit" class="send-btn">Send Message on WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="background-color: #000000; color: #ffffff; text-align: center; padding: 16px 10px; font-size: 14px; margin-top: 30px;">
+        <p style="margin: 0;">&copy; 2026 Nadeesha Electricals. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
